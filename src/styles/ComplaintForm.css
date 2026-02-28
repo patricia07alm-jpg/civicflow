@@ -1,0 +1,85 @@
+/* Complaint Form Page */
+.cf-layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+
+.cf-sidebar {
+  background: var(--gradient); color: white;
+  padding: 2rem 1.5rem; position: sticky; top: 0; height: 100vh; overflow-y: auto;
+}
+.cf-sidebar h3 { font-family: var(--font-display); font-size: 1.1rem; font-weight: 800; margin-bottom: 0.4rem; }
+.cf-sidebar > p { font-size: 0.8rem; opacity: 0.8; line-height: 1.5; margin-bottom: 2rem; }
+.cf-sidebar-step { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 1.25rem; }
+.cf-sidebar-num {
+  width: 24px; height: 24px; border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.5);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.7rem; font-weight: 700; flex-shrink: 0; margin-top: 2px;
+}
+.cf-sidebar-num.active { background: white; color: #764ba2; border-color: white; }
+.cf-sidebar-num.done { background: rgba(255,255,255,0.3); border-color: white; }
+.cf-sidebar-text h4 { font-size: 0.82rem; font-weight: 700; margin-bottom: 2px; }
+.cf-sidebar-text p { font-size: 0.75rem; opacity: 0.75; }
+.cf-sidebar-tip {
+  background: rgba(255,255,255,0.15); border-radius: 10px;
+  padding: 1rem; margin-top: 1.5rem;
+}
+.cf-sidebar-tip p { font-size: 0.78rem; opacity: 0.9; margin: 0; }
+
+.cf-main { padding: 2rem; max-width: 700px; }
+.cf-header { margin-bottom: 2rem; }
+.cf-header h2 { font-family: var(--font-display); font-size: 1.6rem; font-weight: 800; color: var(--text-1); margin-bottom: 0.25rem; }
+.cf-header p { font-size: 0.875rem; color: var(--text-3); }
+
+.cf-section {
+  background: white; border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem;
+}
+.cf-section-title {
+  font-size: 0.75rem; font-weight: 700; color: var(--primary);
+  text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 1.25rem;
+  display: flex; align-items: center; gap: 6px;
+}
+.ai-note { color: var(--primary); font-size: 0.7rem; font-weight: 700; text-transform: none; letter-spacing: 0; margin-left: 4px; }
+
+.gps-display {
+  background: var(--gradient-soft); border: 1px solid #C7D2FE;
+  border-radius: 8px; padding: 0.75rem 1rem;
+  font-size: 0.85rem; color: var(--text-2);
+  display: flex; align-items: center; gap: 8px;
+}
+
+.upload-zone {
+  border: 2px dashed var(--border-dark); border-radius: 10px;
+  padding: 1.5rem; text-align: center; cursor: pointer; transition: all 0.2s; background: #FAFBFC;
+}
+.upload-zone:hover { border-color: var(--primary); background: #EFF6FF; }
+.upload-zone-icon { font-size: 2rem; margin-bottom: 0.5rem; }
+.upload-zone p { font-size: 0.85rem; color: var(--text-3); }
+.upload-zone small { font-size: 0.75rem; color: var(--text-4); }
+
+.img-preview-grid { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 0.75rem; }
+.img-preview { width: 80px; height: 64px; border-radius: 6px; object-fit: cover; border: 1px solid var(--border); }
+.img-count { margin-top: 8px; font-size: 0.82rem; color: var(--primary); font-weight: 600; }
+
+.cf-submit-bar {
+  background: white; border: 1px solid var(--border); border-radius: var(--radius);
+  padding: 1.25rem 1.5rem; display: flex; align-items: center;
+  justify-content: space-between; gap: 1rem;
+}
+.cf-submit-info { font-size: 0.8rem; color: var(--text-3); }
+.cf-submit-info strong { color: var(--text-1); display: block; font-size: 0.875rem; margin-bottom: 2px; }
+
+.btn-cf-submit {
+  padding: 0.75rem 2rem; border-radius: 8px; font-size: 0.9rem;
+  font-weight: 700; background: var(--gradient); color: white; border: none;
+  cursor: pointer; font-family: var(--font); transition: all 0.2s;
+  white-space: nowrap;
+}
+.btn-cf-submit:hover { opacity: 0.9; transform: translateY(-1px); }
+.btn-cf-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+
+@media (max-width: 768px) {
+  .cf-layout { grid-template-columns: 1fr; }
+  .cf-sidebar { display: none; }
+  .cf-submit-bar { flex-direction: column; align-items: stretch; }
+  .btn-cf-submit { width: 100%; text-align: center; }
+}
